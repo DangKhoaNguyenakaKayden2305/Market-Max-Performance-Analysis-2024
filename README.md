@@ -6,6 +6,8 @@ This repository presents a comprehensive analysis of MarketMax’s 2024 operatio
 **1. Project Overview**
 
 This project focuses on deriving actionable insights from MarketMax’s retail operations for the year 2024. Analysis was conducted using the dataset provided across multiple sheets, including raw transactions, profitability calculations, monthly trends, and customer segmentation metrics.
+<img width="1912" height="938" alt="image" src="https://github.com/user-attachments/assets/40dec4ec-6900-4237-a610-89fff19b602d" />
+Performance Dashboard
 
 **Objectives:**
 
